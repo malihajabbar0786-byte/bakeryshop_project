@@ -1,0 +1,98 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cakes</title>
+
+<style>
+
+body{
+    font-family:Poppins;
+    background:#fff5f2;
+    padding:40px;
+}
+
+.container{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+button{
+    background:#5e1f12;
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>Pastries</h1>
+
+<div class="container">
+
+<div class="card">
+    <img src="choco.jpeg">
+
+    <h3>Choco</h3>
+
+    <p>Rs. 500</p>
+
+<form action="cart.php" method="POST">
+
+<input type="hidden" name="name" value="Choco">
+
+<input type="hidden" name="price" value="500">
+
+<button name="add_cart">Add To Cart</button>
+
+</form>
+
+</div>
+
+<div class="card">
+
+<img src="csssss.jpeg">
+
+<h3>Customize Special</h3>
+
+<p>Rs. 800</p>
+
+<form action="cart.php" method="POST">
+
+<input type="hidden" name="name" value="Customize Special">
+
+<input type="hidden" name="price" value="800">
+
+<button name="add_cart">Add To Cart</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
